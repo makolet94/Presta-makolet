@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>soracaissepos</name>
+    <displayName><![CDATA[Sora Caisse&reg; POS]]></displayName>
+    <version><![CDATA[3.1.8]]></version>
+    <description><![CDATA[Centralisez et optimisez votre commerce et e-commerce avec Sora Caisse POS]]></description>
+    <author><![CDATA[Sora Websoft]]></author>
+    <tab><![CDATA[merchandizing]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+</module>

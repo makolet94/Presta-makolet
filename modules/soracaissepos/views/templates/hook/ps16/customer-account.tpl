@@ -1,0 +1,1 @@
+<li><a href="{$soraposcontrollerlink|escape:'html':'UTF-8'}" title="{l s='My store purchases' mod='soracaissepos'}"><i class="scico-pcalc"></i><span>{l s='My store purchases' mod='soracaissepos'}</span></a></li>

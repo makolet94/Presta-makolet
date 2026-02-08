@@ -1,0 +1,12 @@
+{shop_name}
+
+Hola {firstname} {lastname}
+
+Gracias por crear su cuenta de cliente en nuestra tienda, {store_name}.
+Ahora puede entrar en nuestro sitio web {shop_name}, con sus códigos de acceso siguientes:
+
+Dirección e-mail : {email}
+
+Contraseña : {passwd}
+
+Nos vemos pronto en nuestro sitio web {shop_name}.

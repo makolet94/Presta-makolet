@@ -1,0 +1,60 @@
+div[class$="Tabs"] { padding:1px 0; min-height: 60px;    position: relative;}
+ul[class$="TabsNavigation"] { margin:0; padding:0; text-align:left; width: 100%;display: flex; width: 100%;}
+ul[class$="TabsNavigation"] li { list-style:none; display:block; float:left; margin:0 1px 0 0; padding:0;}
+ul[class$="TabsNavigation"] li.fr-tab {float: right;}
+ul[class$="TabsNavigation"] li a {
+    border: solid 1px #d3d8db;
+    color: #218CF3;
+    padding: 0 15px;
+    display:block;
+    line-height: 40px;
+    background: #FFFFFF;
+    text-decoration: none;
+    font-family: "Ubuntu Condensed",Helvetica,Arial,sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    text-transform: uppercase;
+    outline: 0;
+}
+ul[class$="TabsNavigation"] li a.selected{
+    font-weight: 600;
+}
+
+ul[class$="TabsNavigation"] li a:focus {
+    color: #218CF3;
+    text-decoration: none!important;
+    outline: none!important;
+}
+
+ul[class$="TabsNavigation"] li a:hover { background-color:#F6F6F6; text-decoration: none}
+ul[class$="TabsNavigation"] li a.current { background:#fff; color:#555; border-bottom:none; padding-bottom:1px;outline: 0;text-decoration: none;}
+div[class*="TabsContent"] {padding:0; margin-top:0; display:none; border:1px solid #d3d8db;}
+div[class*="TabsContent"].currentTab { display:block; clear: both;}
+
+
+div[class*="TabsVertical"] {
+    display: flex;
+}
+
+div[class*="TabsVerticalRight"] {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.TabsVertical ul,
+.TabsVerticalRight ul {
+    flex-direction: column;
+    width: 15%;
+}
+
+.TabsVertical ul li a,
+.TabsVerticalRight ul li a {
+    line-height: 1.5;
+    padding: 10px;
+}
+
+.TabsVertical .currentTab,
+.TabsVerticalRight .currentTab {
+    flex-direction: column;
+    width: 85%;
+}

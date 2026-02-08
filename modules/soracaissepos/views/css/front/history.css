@@ -1,0 +1,14 @@
+#content > table {
+   display: none;
+}
+
+.scposloader {
+    width: 32px;
+    height: 32px;
+    margin: 20px auto;
+}
+
+.scposloader img {
+    max-width: 100%;
+    height: auto;
+}

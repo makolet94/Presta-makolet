@@ -1,0 +1,4 @@
+Produit ID(id_produit);Declinaison ID (id_product_attribute);Nom produit;Regle de taxe magasin (id_tax_rules_group);Prix TTC;Reduction Magasin;Type de Reduction (amount/percentage)
+1;1;Premier exemple;1;30;10;percentage
+1;2;Deuxieme exemple;1;30;5;amount
+2;0;Troisieme exemple;1;30;;

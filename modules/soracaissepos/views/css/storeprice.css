@@ -1,0 +1,122 @@
+div.STPriceTabsContent {
+    border: none;
+    padding-top: 15px;
+}
+
+.loading-bk {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 1.2rem;
+}
+
+.loading-bk img {
+    width: 64px;
+}
+
+.loading-bk span {
+    margin-top: 15px;
+}
+
+.storeprice-dl-example {
+    display: flex;
+    justify-content: flex-end;
+}
+.storeprice-dl-example a {
+    margin-bottom: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.storeprice-dl-example a i{
+    margin-right: 5px;
+    font-size: 1rem;
+}
+
+.storepriceimg {
+    width: 40px;
+}
+.storepriceaction .icon-file-powerpoint-o {
+    font-size: 18px;
+}
+
+.storepricefinalprice {
+    text-align: right;
+}
+
+.storepricetaxincl-col {
+    width: 98px;
+}
+
+.storepricereduction-col {
+    width: 130px;
+}
+
+.storepricereduction {
+    width: 68px !important;
+    float: left !important;
+    border-right: none !important;
+    border-radius: 4px 0 0 4px;
+    padding-right: 0 !important;
+}
+
+.storepricereductiontype {
+    border-left: 0 !important;
+    border-radius: 0 4px 4px 0 !important;
+    padding-left: 0 !important;
+    float: left !important;
+    padding-top: 5px !important;
+}
+
+.deleteproduct.btn.btn-default {
+    width: 30px;
+    text-align: center;
+    color: red;
+}
+
+.deleteproduct.btn.btn-default i {
+    color: red;
+}
+
+.flexstretch {
+    display: flex;
+    align-items: stretch;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+}
+
+.flexstretch .panel {
+    width: 100%;
+}
+
+.flexstretch .panel.fpanell {
+    width: 74%;
+}
+
+.flexstretch .panel.fpanelr {
+    margin-left: 1%;
+    width: 25%;
+}
+.flexstretch .panel.fpanelr .panel-footer {
+    bottom: 20px;
+    position: absolute;
+    width: 100%;
+}
+
+@media (max-width: 1199px) {
+    .flexstretch .panel.fpanell {
+        width: 60%;
+    }
+
+    .flexstretch .panel.fpanelr {
+        margin-left: 1%;
+        width: 39%;
+    }
+}
+
+.help-block {
+    margin-top: -5px!important;
+}
+

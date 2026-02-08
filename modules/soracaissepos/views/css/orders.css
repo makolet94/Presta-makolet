@@ -1,0 +1,15 @@
+body.adminorders .span.label.label-inactive,
+body.adminorders #documents_table a.btn,
+body.adminorders #formAddPaymentPanel .form-horizontal,
+body.adminorders #formAddPayment .current-edit,
+body.adminorders #add_product,
+body.adminorders #add_voucher,
+body.adminorders #orderProducts .btn-group,
+body.adminorders #shipping .label-success,
+body.adminorders #shipping .label-inactive,
+body.adminorders #addressShipping .btn,
+body.adminorders select[name="id_address"],
+body.adminorders #addressInvoice .btn,
+body.adminorders #desc-order-standard_refund {
+    display : none !important;
+}

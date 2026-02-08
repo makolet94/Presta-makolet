@@ -1,0 +1,12 @@
+{shop_name}
+
+Hola {firstname} {lastname}
+
+Su cuenta de cliente {store_name} acaba de ser actualizada.
+Ahora puede conectarse a nuestro sitio {shop_name}, con sus códigos a continuación:
+
+Dirección de correo electrónico: {email}
+
+Contraseña: {passwd}
+
+Nos vemos pronto en nuestro website {shop_name}.

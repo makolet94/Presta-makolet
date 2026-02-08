@@ -1,0 +1,63 @@
+2025-06-09 14:50:08
+array (
+  'class' => 'PosApi',
+  'function' => 'initConnexion',
+  'params' => 
+  array (
+    'token' => '69806a40ebdab9cbd5b178409bcc66a7',
+    'sMail' => 'immeublechillygestion@gmail.com',
+    'idStore' => '1',
+  ),
+  'origin' => 'soracaissepos',
+  'typemethod' => 'ob',
+  'wsmethod' => 'getdata',
+  '' => NULL,
+)
+2025-06-09 14:50:08
+array (
+  'connector_name' => 'soracaissepos',
+  'class' => 'PosApi',
+  'function' => 'setAuth',
+  'params' => 
+  array (
+    'auth' => 'ShbUbaLCXZvk/mgj87SakDp361z1h/v9uim9vmDF6LcBpR6e+G66dq8JKsXztafhxXJgvakbsgphqETsD34MCb7llYka1pNMm/7/07wQ2zu2kZ9dotldn5IOq2EyRjKWFR35oYDdmlSlLKwCuRtdrg==',
+    'id_emp' => '1',
+    'apiurl' => 'https://arthur.soracaisse.com',
+  ),
+  'origin' => 'soracaissepos',
+  'typemethod' => 'ob',
+  'wsmethod' => 'getdata',
+  '' => NULL,
+)
+2025-06-09 14:50:14
+array (
+  'class' => 'SoraposApi',
+  'function' => 'initConnexion',
+  'params' => 
+  array (
+    'token' => '69806a40ebdab9cbd5b178409bcc66a7',
+    'idEmployee' => 0,
+    'sMail' => 'immeublechillygestion@gmail.com',
+    'idShop' => 0,
+    'idStore' => 0,
+  ),
+  'origin' => 'soracaissepos',
+  'typemethod' => 'ob',
+  'wsmethod' => 'getdatas',
+)
+2025-06-09 14:50:14
+array (
+  'class' => 'SoraposApi',
+  'function' => 'initConnexion',
+  'params' => 
+  array (
+    'token' => '69806a40ebdab9cbd5b178409bcc66a7',
+    'idEmployee' => '1',
+    'sMail' => '',
+    'idShop' => 0,
+    'idStore' => 1,
+  ),
+  'origin' => 'soracaissepos',
+  'typemethod' => 'ob',
+  'wsmethod' => 'getdatas',
+)

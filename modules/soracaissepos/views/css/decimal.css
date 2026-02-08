@@ -1,0 +1,44 @@
+.storepriceimg {
+    width: 40px;
+}
+.storepriceaction .icon-file-powerpoint-o {
+    font-size: 18px;
+}
+
+.storepricefinalprice {
+    text-align: right;
+}
+
+.storepricetaxincl-col {
+    width: 98px;
+}
+
+.storepricereduction-col {
+    width: 130px;
+}
+
+.storepricereduction {
+    width: 68px !important;
+    float: left !important;
+    border-right: none !important;
+    border-radius: 4px 0 0 4px;
+    padding-right: 0 !important;
+}
+
+.storepricereductiontype {
+    border-left: 0 !important;
+    border-radius: 0 4px 4px 0 !important;
+    padding-left: 0 !important;
+    float: left !important;
+    padding-top: 5px !important;
+}
+
+.deleteproduct.btn.btn-default {
+    width: 30px;
+    text-align: center;
+    color: red;
+}
+
+.deleteproduct.btn.btn-default i {
+    color: red;
+}

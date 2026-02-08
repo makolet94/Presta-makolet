@@ -1,0 +1,42 @@
+Name;Parent category;Root category (0/1);Description;Meta title;Meta keywords;Meta description;URL rewritten
+Fruits et Légumes;;1;Découvrez nos fruits et légumes frais, sélectionnés avec soin.;Fruits et Légumes frais;fruits, légumes, frais;Fruits et légumes frais et sains pour vos repas.;fruits-et-legumes
+Fruits frais;Fruits et Légumes;0;Fruits frais, de saison et certifiés.;Fruits frais de qualité;fruits, frais, saison;Des fruits frais et délicieux pour chaque occasion.;fruits-frais
+Légumes frais;Fruits et Légumes;0;Légumes frais, croquants et de saison.;Légumes frais;légumes, frais, saison;Légumes frais pour une alimentation saine et équilibrée.;legumes-frais
+Fruits secs;Fruits et Légumes;0;Fruits secs pour vos encas et recettes.;Fruits secs;fruits, secs, snacks;Des fruits secs délicieux pour des encas sains et naturels.;fruits-secs
+Herbes aromatiques;Fruits et Légumes;0;Herbes aromatiques fraîches pour vos plats.;Herbes aromatiques;herbes, aromatiques, fraîches;Des herbes aromatiques fraîches pour rehausser vos plats.;herbes-aromatiques
+Viandes et Charcuteries;;1;Viandes fraîches et charcuteries sous supervision rabbinique.;Viandes et charcuteries cacher;viande, charcuterie, frais, cacher;Viandes et charcuteries conformes à la cacheroute.;viandes-charcuteries
+Viandes fraîches;Viandes et Charcuteries;0;Viandes fraîches et tendres, sélectionnées avec soin.;Viandes fraîches;viande, fraîche, tendres;Découvrez nos viandes fraîches pour vos repas casher.;viandes-fraiches
+Volailles;Viandes et Charcuteries;0;Volailles certifiées cacher, pour tous vos plats.;Volailles cacher;volaille, viande, cacher;Volailles sélectionnées pour des repas savoureux et cacher.;volailles
+Viande hachée;Viandes et Charcuteries;0;Viande hachée fraîche pour toutes vos recettes.;Viande hachée;viande, hachée, fraîche;Viande hachée de qualité pour vos repas.;viande-hachee
+Côtelettes;Viandes et Charcuteries;0;Côtelettes de viande fraîches et de qualité.;Côtelettes de viande;viande, côtelettes, fraîche;Des côtelettes savoureuses pour vos plats.;cotelettes
+Produits Laitiers;;1;Découvrez nos produits laitiers certifiés cacher.;Produits laitiers cacher;lait, yaourt, fromage, cacher;Produits laitiers conformes à la cacheroute.;produits-laitiers
+Lait;Produits Laitiers;0;Lait frais et certifié cacher pour tous vos besoins.;Lait cacher;lait, frais, cacher;Lait frais pour une alimentation saine et équilibrée.;lait
+Yaourts;Produits Laitiers;0;Yaourts crémeux et délicieux, disponibles en plusieurs saveurs.;Yaourts;yaourt, crémeux, frais;Yaourts frais et délicieux pour vos petits déjeuners et desserts.;yaourts
+Crèmes;Produits Laitiers;0;Crèmes fraîches et riches pour vos recettes.;Crèmes;crème, fraîche, laitière;Crèmes fraîches pour des recettes onctueuses.;cremes
+Fromages à pâte dure;Produits Laitiers;0;Fromages à pâte dure, sélectionnés avec soin.;Fromages à pâte dure;fromage, pâte dure, lait;Découvrez notre sélection de fromages à pâte dure.;fromages-durs
+Fromages frais;Produits Laitiers;0;Fromages frais et savoureux, pour vos repas.;Fromages frais;fromage, frais, lait;Fromages frais pour des repas légers et délicieux.;fromages-frais
+Fromages fondus;Produits Laitiers;0;Fromages fondus, parfaits pour vos gratins et plats.;Fromages fondus;fromage, fondu, lait;Fromages fondus pour vos recettes gourmandes.;fromages-fondus
+Pâtisserie et Confiserie;;1;Gâteaux, biscuits et confiseries pour tous les goûts.;Pâtisserie et Confiserie;pâtisserie, biscuits, confiserie;Des douceurs et sucreries pour toute la famille.;patisserie-confiserie
+Gâteaux;Pâtisserie et Confiserie;0;Gâteaux savoureux pour toutes les occasions.;Gâteaux;gâteaux, sucré, pâtisserie;Gâteaux délicieux pour vos fêtes et repas.;gateaux
+Biscuits;Pâtisserie et Confiserie;0;Biscuits faits maison, pour un goût authentique.;Biscuits;biscuits, sucré, pâtisserie;Biscuits pour accompagner vos moments gourmands.;biscuits
+Chocolats;Pâtisserie et Confiserie;0;Chocolats fins pour tous les amateurs de douceurs.;Chocolats;chocolat, sucré, confiserie;Chocolats de qualité pour un moment gourmand.;chocolats
+Bonbons;Pâtisserie et Confiserie;0;Bonbons colorés et sucrés pour vos enfants.;Bonbons;bonbons, sucré, confiserie;Bonbons pour un plaisir sucré à toute heure.;bonbons
+Desserts lactés;Pâtisserie et Confiserie;0;Desserts lactés onctueux et délicieux.;Desserts lactés;desserts, lactés, sucré;Desserts lactés savoureux pour toute la famille.;desserts-lactes
+Épicerie Salée;;1;Produits salés pour assaisonner vos plats.;Épicerie Salée;épicerie, salé, alimentaire;Produits salés pour des repas savoureux.;epicerie-salee
+Céréales;Épicerie Salée;0;Céréales variées pour vos petits déjeuners.;Céréales;céréales, petit déjeuner;Céréales nourrissantes et délicieuses.;cereales
+Pâtes;Épicerie Salée;0;Pâtes fraîches et savoureuses, idéales pour vos repas.;Pâtes;pâtes, alimentaire;Pâtes pour vos plats de tous les jours.;pates
+Riz;Épicerie Salée;0;Riz de qualité pour accompagner vos plats.;Riz;riz, alimentaire;Riz savoureux et pratique pour vos repas.;riz
+Conserves;Épicerie Salée;0;Conserves de légumes et viandes pour vos recettes.;Conserves;conserve, légumes, viande;Conserves pratiques pour un repas rapide.;conserves
+Sauces;Épicerie Salée;0;Sauces pour assaisonner vos plats avec goût.;Sauces;sauces, épicerie, salé;Sauces délicieuses pour compléter vos repas.;sauces
+Épices;Épicerie Salée;0;Épices variées pour rehausser vos plats.;Épices;épices, assaisonnement;Épices pour une explosion de saveurs dans vos plats.;epices
+Huiles;Épicerie Salée;0;Huiles d'olive et autres huiles pour vos cuisines.;Huiles;huile, cuisine, alimentaire;Huiles d'olive et autres huiles pour cuisiner.;huiles
+Pains et Viennoiseries;;1;Pains frais et viennoiseries pour le petit-déjeuner.;Pains et Viennoiseries;pains, viennoiseries;Des pains frais pour commencer la journée.;pains-viennoiseries
+Pains de shabbat;Pains et Viennoiseries;0;Pains de shabbat pour le dîner traditionnel.;Pains de Shabbat;pains, shabbat;Pains de shabbat pour un repas traditionnel.;pains-shabbat
+Pains complets;Pains et Viennoiseries;0;Pains complets pour un repas sain.;Pains complets;pain, complet, sain;Pains complets pour une alimentation équilibrée.;pains-complets
+Pains de mie;Pains et Viennoiseries;0;Pains de mie moelleux pour vos repas.;Pains de mie;pain, mie;Pains de mie doux et savoureux.;pains-de-mie
+Viennoiseries;Pains et Viennoiseries;0;Viennoiseries fraîches pour le petit-déjeuner.;Viennoiseries;viennoiserie, sucré;Viennoiseries savoureuses pour vos moments gourmands.;viennoiseries
+Produits Surgelés;;1;Surgelés de qualité, pratiques pour chaque repas.;Produits Surgelés;surgelés, congelé;Produits surgelés pour vos repas rapides.;produits-surgeles
+Viandes surgelées;Produits Surgelés;0;Viandes surgelées de qualité.;Viandes surgelées;viande, surgelée;Viandes surgelées pour vos repas de dernière minute.;viandes-surgeles
+Poissons surgelés;Produits Surgelés;0;Poissons surgelés, frais et savoureux.;Poissons surgelés;poisson, surgelé;Poissons surgelés pour une préparation rapide.;poissons-surgeles
+Plats préparés;Produits Surgelés;0;Plats préparés congelés pour gagner du temps.;Plats préparés;plat, préparé, surgelé;Plats préparés congelés pour un repas rapide et délicieux.;plats-prepares
+Glaces;Produits Surgelés;0;Glaces variées pour toute la famille.;Glaces;glace, sucré;Glaces fraîches pour les moments gourmands.;glaces

@@ -1,0 +1,7 @@
+{shop_name}
+
+Hola{firstname} {lastname},
+
+Después de su visita a nuestra tienda, {store_name},  encontrará adjunto a este correo su documento n° {document_name}.
+
+Encuentre todos nuestros productos en la tienda y en nuestra página web {shop_name} .

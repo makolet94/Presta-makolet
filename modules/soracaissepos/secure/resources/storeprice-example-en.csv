@@ -1,0 +1,4 @@
+Produit ID(id_produit);Attribute ID (id_product_attribute);Product name;Tax rule store (id_tax_rules_group);Price tax incl;Reduction Store;Reduction type (amount/percentage)
+1;1;First example;1;30;10;percentage
+1;2;Second example;1;30;5;amount
+2;0;Third example;1;30;;

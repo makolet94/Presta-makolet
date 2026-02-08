@@ -1,0 +1,71 @@
+Name;Parent category;Root category (0/1)
+Fruits et Légumes;;1
+Fruits frais;Fruits et Légumes;0
+Légumes frais;Fruits et Légumes;0
+Fruits secs;Fruits et Légumes;0
+Herbes aromatiques;Fruits et Légumes;0
+Viandes et Charcuteries;;1
+Viandes fraîches;Viandes et Charcuteries;0
+Volailles;Viandes et Charcuteries;0
+Viande hachée;Viandes et Charcuteries;0
+Côtelettes;Viandes et Charcuteries;0
+Charcuteries diverses;Viandes et Charcuteries;0
+Produits Laitiers;;1
+Lait;Produits Laitiers;0
+Yaourts;Produits Laitiers;0
+Crèmes;Produits Laitiers;0
+Fromages à pâte dure;Produits Laitiers;0
+Fromages frais;Produits Laitiers;0
+Fromages fondus;Produits Laitiers;0
+Pâtisserie et Confiserie;;1
+Gâteaux;Pâtisserie et Confiserie;0
+Biscuits;Pâtisserie et Confiserie;0
+Chocolats;Pâtisserie et Confiserie;0
+Bonbons;Pâtisserie et Confiserie;0
+Desserts lactés;Pâtisserie et Confiserie;0
+Épicerie Salée;;1
+Céréales;Épicerie Salée;0
+Pâtes;Épicerie Salée;0
+Riz;Épicerie Salée;0
+Conserves;Épicerie Salée;0
+Sauces;Épicerie Salée;0
+Épices;Épicerie Salée;0
+Huiles;Épicerie Salée;0
+Pains et Viennoiseries;;1
+Pains de shabbat;Pains et Viennoiseries;0
+Pains complets;Pains et Viennoiseries;0
+Pains de mie;Pains et Viennoiseries;0
+Viennoiseries;Pains et Viennoiseries;0
+Produits Surgelés;;1
+Viandes surgelées;Produits Surgelés;0
+Poissons surgelés;Produits Surgelés;0
+Plats préparés;Produits Surgelés;0
+Glaces;Produits Surgelés;0
+Boissons;;1
+Jus;Boissons;0
+Sodas;Boissons;0
+Eaux;Boissons;0
+Boissons aromatisées;Boissons;0
+Vins rouges;Boissons;0
+Vins blancs;Boissons;0
+Alcools forts;Boissons;0
+Mousseux;Boissons;0
+Alimentation Bébé et Enfant;;1
+Laits infantiles;Alimentation Bébé et Enfant;0
+Petits pots;Alimentation Bébé et Enfant;0
+Snacks enfants;Alimentation Bébé et Enfant;0
+Accessoires bébé;Alimentation Bébé et Enfant;0
+Produits de Saison et Fêtes;;1
+Pessah;Produits de Saison et Fêtes;0
+Rosh Hashana;Produits de Saison et Fêtes;0
+Hanouka;Produits de Saison et Fêtes;0
+Pourim;Produits de Saison et Fêtes;0
+Shabbat;Produits de Saison et Fêtes;0
+Snacks et Apéritifs;;1
+Chips;Snacks et Apéritifs;0
+Crackers;Snacks et Apéritifs;0
+Olives;Snacks et Apéritifs;0
+Dips;Snacks et Apéritifs;0
+Popcorn;Snacks et Apéritifs;0
+Autres;;1
+Produits d'usage général;Autres;0

@@ -1,0 +1,22 @@
+#header,
+#nav-sidebar,
+#footer,
+.page-head {
+    display: none!important;
+}
+
+#main {
+    padding: 15px 0!important;
+}
+
+.page-sidebar #content {
+    margin-left: 0!important;
+}
+
+#content.bootstrap {
+    padding: 0 10px 0!important;
+}
+
+#content > .row {
+    display: none!important;
+}

@@ -1,0 +1,397 @@
+:root {
+  --sc-white: #ffffff;
+  --sc-primary-color: #218cf3;
+  --sc-primary-color-light: #89c6ff;
+  --sc-secondary-color: #ff8c00;
+  --sc-border-color: #d3d8db;
+  --sc-success-color: #28a745;
+  --sc-info-color: #0099ff;
+  --sc-warning-color: #fab000;
+  --sc-error-color: #dc3545;
+}
+
+.SCConfTabs .panel{
+  margin-bottom:0!important;
+  border:0!important;
+}
+
+.SCConfTabsContent {
+  margin-bottom: 20px;
+}
+
+.TabsVertical ul,
+.TabsVerticalRight ul {
+  flex-direction: column;
+  width: 20%;
+}
+
+.TabsVertical .currentTab,
+.TabsVerticalRight .currentTab {
+  flex-direction: column;
+  width: 80%;
+}
+
+#soracaissepos-config {
+  position: relative;
+}
+
+#soracaissepos-config div.scindex-desc,
+#soracaissepos-config p {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+#soracaissepos-config p.bdesc {
+  margin: 20px 0;
+}
+
+#soracaissepos-config p.bdesc a {
+  color: #218cf3;
+}
+
+#soracaissepos-config .btn.btn-primary,
+#soracaissepos-config .btn.btn-default:hover {
+  /* Override PrestaShop CSS */
+  background-color: #218cf3 !important;
+}
+
+#soracaissepos-config .panel {
+  /* Override PrestaShop CSS */
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+}
+
+.swfooter {
+  background: #ffffff;
+  border: 1px solid #d3d8db;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.swfooter .swlogo {
+  border-bottom: 1px solid #218cf3;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+#usermanual-toggle {
+  cursor: pointer;
+  font-weight: 600;
+  color: #218cf3;
+}
+
+#decimallisttable {
+  width: 300px;
+  margin: auto;
+}
+
+#decimallisttable th.idt {
+  width: 60px;
+}
+#decimallisttable th.ty {
+  width: 180px;
+}
+
+#content.bootstrap .panel .panel,
+#soracaissepos-config .panel .pnael {
+  border: none !important;
+  margin: 0 -20px;
+}
+
+ul.simpleTabsNavigation li.scposaddon a {
+  color: #ff8c00;
+}
+
+#soracaissepos-config .panel h2 {
+  margin: 30px auto;
+  color: #218cf3;
+}
+
+#soracaissepos-config .panel h2:first-child {
+  margin: 0 auto 30px auto;
+}
+
+/* ADV BARCODE */
+.barcode-bk .line-first {
+  display: flex;
+  justify-content: center;
+}
+.barcode-bk .line-second {
+  display: flex;
+  justify-content: center;
+}
+
+.barcode-bk .line-third {
+  display: flex;
+  justify-content: space-between;
+}
+
+.barcode-arrow {
+  margin: 0 28px 0 10px;
+}
+
+.barcode-arrow img {
+  max-width: 150px;
+}
+
+.barcode-arrow.left img {
+  -webkit-transform: rotate(90deg) scaleX(-1);
+  transform: rotate(90deg) scaleX(-1);
+}
+
+.barcode-arrow.right img {
+  -webkit-transform: rotate(270deg);
+  transform: rotate(270deg);
+}
+
+.barcode-form-bk {
+  display: flex;
+  width: 40%;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.barcode-form-bk .barcode-form-label:not(:first-child) {
+  margin-top: 10px;
+}
+
+/* END - ADV BARCODE */
+
+/* SINCE 3.1.7 */
+/* plugins */
+div:where(.swal2-container) button:where(.swal2-styled).swal2-default-outline:focus {
+  box-shadow: none!important;
+}
+div:where(.swal2-container) .swal2-html-container {
+  font-size: 1rem!important;
+}
+.swal2-content .icon-download {
+  font-size: 1.2rem;
+  color: var(--sc-primary-color);
+}
+/* general */
+.d-flex {
+  display: flex;
+  flex-wrap: wrap;
+}
+.w100 {
+  width: 100%;
+}
+
+.flex-direction-column {
+  flex-direction: column;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+.justify-content-end {
+  justify-content: flex-end;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.font-weight-bold {
+  font-weight: 600 !important;
+}
+
+#soracaissepos-config .d-none {
+  display: none !important;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sctitle {
+  font-size: 1rem;
+}
+.scpos-loader {
+  margin: auto;
+  display: block;
+}
+
+.scprogressbar {
+  position: relative;
+  height: 5px;
+  width: 100%;
+  border: 1px solid var(--sc-primary-color);
+  border-radius: 5px;
+  height: 4px;
+  overflow: hidden;
+}
+
+.scprogressbar .progresscontent {
+  background: var(--sc-primary-color-light);
+  width: 0;
+  height: 100%;
+}
+
+.scprogressbar .progresstxt {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.scprogressbar .progresstxt small {
+  font-size: 0.7rem;
+}
+
+.js_scindex-process {
+  display: none;
+}
+.scindex-running {
+  margin-top: 10px;
+}
+
+.scindexprogressbar {
+  height: 30px;
+}
+
+.indexing_shops .sctitle {
+  margin-top: 25px;
+}
+
+.scpos-card {
+  border: 1px solid var(--sc-border-color);
+  display: flex;
+  border-radius: 5px;
+  padding: 15px 4px;
+}
+
+.scpos-card .title {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: var(--sc-primary-color-light);
+}
+
+.scpos-card .small-txt {
+  font-size: 0.65rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: var(--sc-secondary-color);
+}
+
+.scpos-card .big-txt {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: var(--sc-primary-color);
+}
+
+.scpos-card .scpos-icon-rounded {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  border: 1px solid;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.1rem;
+  border-radius: 50%;
+  padding-top: 2px;
+}
+
+.scpos-card .scpos-icon-rounded.success {
+  color: var(--sc-white);
+  background-color: var(--sc-success-color);
+  border-color: var(--sc-success-color);
+}
+
+.scpos-card .scpos-icon-rounded.warning {
+  color: var(--sc-white);
+  background-color: var(--sc-warning-color);
+  border-color: var(--sc-warning-color);
+}
+.scpos-card .scpos-icon-rounded.error {
+  color: var(--sc-white);
+  background-color: var(--sc-error-color);
+  border-color: var(--sc-error-color);
+}
+
+.help-block.scpos-help-block-danger {
+  color: var(--sc-error-color)!important;
+}
+.help-block.scpos-help-block-warning {
+  color: var(--sc-warning-color)!important;
+}
+.help-block.scpos-help-block-info {
+  color: var(--sc-info-color)!important;
+}
+.help-block.scpos-help-block-success {
+  color: var(--sc-success-color)!important;
+}
+
+.scpos-highlighter{
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.scpos-highlighter-danger{
+  color: var(--sc-error-color);
+  background-color: #f9f2f4;
+}
+.scpos-highlighter-info{
+  color: var(--sc-info-color);
+  background-color: #f2f6f9;
+}
+
+.scpos-color-danger {
+  color: var(--sc-error-color);
+}
+.scpos-color-success {
+  color: var(--sc-success-color);
+}
+.scpos-color-warning {
+  color: var(--sc-warning-color);
+}
+.nomargin {
+  margin: 0!important;
+}
+/* specific */
+.scpos-required-icon {
+  font-size: 1rem;
+}
+
+#scindexer .scindex-desc {
+  padding: 0 0 20px;
+}
+
+#scindexer .bottombtns .btn {
+  margin: 10px;
+}
+
+.scposindexer-card,
+.scposindexer-card-placeholder {
+  min-height: 98px;
+}
+.scposindexer-card-placeholder {
+  margin-bottom: 15px;
+}
+pre.scpos-cron-link {
+  white-space: pre-wrap;
+}
+.bootstrap .table.prerequisites-table tbody>tr>td{
+  height: 50px;
+  padding: 7px;
+}
+/* END SINCE 3.1.7 */
